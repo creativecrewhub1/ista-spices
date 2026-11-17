@@ -3,19 +3,24 @@ import { Share2, Globe, MessageCircle, Mail, Phone, MapPin } from 'lucide-react'
 
 export function SpicestFooter() {
   return (
-    <footer className="bg-[#1C130A] text-amber-50/90 pt-16 pb-12 border-t border-amber-950/40" id="footer">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+    <footer className="bg-[#1C130A] text-amber-50/90 pt-16 lg:pt-24 pb-12 2xl:pb-16 border-t border-amber-950/40" id="footer">
+      <div className="mx-auto w-full max-w-[min(94vw,2200px)] px-4 sm:px-8 lg:px-12 2xl:px-16 space-y-12 lg:space-y-16">
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12 2xl:gap-16">
           
           {/* Column 1: Brand Info */}
           <div className="lg:col-span-2 space-y-4">
-            <Link to="/shop" className="flex items-center gap-2">
+            <Link to="/shop" className="flex items-center gap-2.5">
+              <img
+                src="/images/spicest/logo.webp"
+                alt="Ista logo"
+                className="size-8 rounded-full object-cover shadow-sm ring-1 ring-amber-500/30"
+              />
               <span className="font-display text-2xl font-extrabold tracking-wider text-[#E85D19]">
                 ISTA SPICES
               </span>
             </Link>
-            <p className="text-xs sm:text-sm text-amber-200/70 leading-relaxed max-w-sm">
+            <p className="text-xs sm:text-sm lg:text-base text-amber-200/70 leading-relaxed max-w-sm lg:max-w-md">
               Through our passion for authentic flavors, we bring you world-class single-origin spices, hand-harvested herbs, and traditional cold-pressed oils.
             </p>
             <div className="flex items-center space-x-3 text-amber-200/70 pt-2">

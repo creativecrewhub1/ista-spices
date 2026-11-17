@@ -38,12 +38,12 @@ export function ShopAllPage() {
     <div className={cn('storefront min-h-svh bg-white font-sans text-gray-900', pageEnter)}>
       <SpicestHeader />
 
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[min(94vw,2200px)] px-4 py-10 sm:px-8 lg:px-12 2xl:px-16">
         <div className="mb-8 flex flex-col gap-2">
-          <h1 className="font-display text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h1 className="font-display text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl 2xl:text-5xl">
             Shop all products
           </h1>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm 2xl:text-base text-gray-500">
             Freshly ground spices and cold-pressed oils, packed to order.
           </p>
         </div>
@@ -57,7 +57,7 @@ export function ShopAllPage() {
             </TabsList>
           </Tabs>
 
-          <div className="relative sm:w-64">
+          <div className="relative sm:w-64 2xl:w-80">
             <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-gray-400" aria-hidden="true" />
             <Input
               value={query}
@@ -74,7 +74,7 @@ export function ShopAllPage() {
         ) : filtered.length === 0 ? (
           <p className="py-16 text-center text-sm text-gray-400">No products match your search.</p>
         ) : (
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4 2xl:grid-cols-5 min-[2200px]:grid-cols-6">
             {filtered.map((product) => (
               <SpicestProductCard key={product.id} product={product} />
             ))}

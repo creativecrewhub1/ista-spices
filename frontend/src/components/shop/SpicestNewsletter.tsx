@@ -18,22 +18,22 @@ export function SpicestNewsletter() {
   }
 
   return (
-    <section className="py-12 bg-white" id="newsletter">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-[#FEF4E5] p-8 sm:p-12 lg:p-14 border border-orange-100 flex flex-col md:flex-row items-center justify-between gap-8 shadow-sm">
+    <section className="py-12 sm:py-16 lg:py-24 bg-white" id="newsletter">
+      <div className="mx-auto w-full max-w-[min(94vw,2200px)] px-4 sm:px-8 lg:px-12 2xl:px-16">
+        <div className="rounded-3xl bg-[#FEF4E5] p-8 sm:p-12 lg:p-16 2xl:p-20 border border-orange-100 flex flex-col md:flex-row items-center justify-between gap-8 shadow-sm">
           
           {/* Left Text */}
-          <div className="space-y-2 text-center md:text-left max-w-md">
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
+          <div className="space-y-2 text-center md:text-left max-w-md lg:max-w-xl 2xl:max-w-2xl">
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl 2xl:text-5xl font-extrabold text-gray-900 tracking-tight">
               Be Always Updated With Us
             </h2>
-            <p className="text-xs sm:text-sm text-gray-600 font-sans">
+            <p className="text-xs sm:text-sm lg:text-base text-gray-600 font-sans">
               Join our email subscription now to get exclusive discounts and fresh spice updates.
             </p>
           </div>
 
           {/* Right Email Input Form */}
-          <div className="w-full md:w-auto min-w-[300px] sm:min-w-[420px]">
+          <div className="w-full md:w-auto min-w-[300px] sm:min-w-[420px] 2xl:min-w-[520px]">
             {subscribed ? (
               <div className="flex items-center justify-center gap-2 rounded-full bg-emerald-100 py-3.5 px-6 text-sm font-bold text-emerald-800 animate-in fade-in">
                 <Check className="size-5" />

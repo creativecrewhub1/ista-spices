@@ -19,7 +19,7 @@ export function CartPage() {
   return (
     <div className={cn('storefront min-h-svh bg-[#fff9f2] pb-8 font-sans text-foreground', pageEnter)}>
       <ShopHeader />
-      <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10 lg:px-8">
+      <div className="mx-auto w-full max-w-[min(94vw,1600px)] px-4 py-6 sm:px-8 sm:py-10 lg:px-12">
         <div className="mb-7 flex items-center gap-4">
           <Link to="/shop" aria-label="Back to shop" className="flex size-11 shrink-0 items-center justify-center rounded-full bg-white text-[#6a4b38] shadow-sm ring-1 ring-[#f1dfcb] transition-colors hover:text-[#e85d19]"><ArrowLeft className="size-5" /></Link>
           <div><p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#d85818]">Your selections</p><h1 className="font-display text-3xl font-semibold text-[#2b1b12] sm:text-4xl">Shopping cart</h1></div>

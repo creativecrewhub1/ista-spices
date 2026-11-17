@@ -28,13 +28,13 @@ export function SpicestProductGrid({ products }: SpicestProductGridProps) {
   const selectedId = featured.some((product) => product.id === activeId) ? activeId : featured[0]?.id
 
   return (
-    <section id="products" className="featured-range scroll-mt-20 overflow-hidden py-16 sm:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-9 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+    <section id="products" className="featured-range scroll-mt-20 overflow-hidden py-16 sm:py-20 lg:py-28 2xl:py-36">
+      <div className="mx-auto w-full max-w-[min(94vw,2200px)] px-4 sm:px-8 lg:px-12 2xl:px-16">
+        <div className="mb-9 lg:mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-[#f4a66b]">The ISTA collection</p>
-            <h2 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">Good food begins <span className="italic text-[#f28c43]">here.</span></h2>
-            <p className="mt-3 max-w-xl text-sm leading-6 text-[#e7d5c6] sm:text-base">Discover the flavours that bring warmth, colour and character to your table.</p>
+            <p className="mb-3 text-xs 2xl:text-sm font-bold uppercase tracking-[0.24em] text-[#f4a66b]">The ISTA collection</p>
+            <h2 className="font-display text-4xl font-semibold leading-tight sm:text-5xl 2xl:text-6xl">Good food begins <span className="italic text-[#f28c43]">here.</span></h2>
+            <p className="mt-3 max-w-xl 2xl:max-w-2xl text-sm leading-6 text-[#e7d5c6] sm:text-base 2xl:text-lg">Discover the flavours that bring warmth, colour and character to your table.</p>
           </div>
           <Link to="/shop/all" className="inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#fffaf3] px-5 text-sm font-semibold text-[#39251a] transition-colors hover:bg-[#f8ddc5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">View all products <ArrowRight className="size-4" aria-hidden="true" /></Link>
         </div>
@@ -60,9 +60,9 @@ export function SpicestProductGrid({ products }: SpicestProductGridProps) {
                   <span className={`absolute left-5 top-4 z-10 text-xs font-bold tracking-[0.16em] ${active ? 'text-[#d85818]' : 'text-white lg:text-[#d85818]'}`}>{String(index + 1).padStart(2, '0')}</span>
 
                   {active ? (
-                    <div className="absolute inset-x-0 bottom-0 z-10 p-5 text-white sm:p-7 lg:p-9">
-                      <h3 className="font-display text-2xl font-semibold leading-tight sm:text-3xl">{product.name}</h3>
-                      <p className="mt-2 line-clamp-2 max-w-xl text-sm leading-6 text-[#f3e6dc]">{product.description || 'A flavourful addition to the meals you make and the moments you share.'}</p>
+                    <div className="absolute inset-x-0 bottom-0 z-10 p-5 text-white sm:p-7 lg:p-9 2xl:p-12">
+                      <h3 className="font-display text-2xl font-semibold leading-tight sm:text-3xl 2xl:text-4xl">{product.name}</h3>
+                      <p className="mt-2 line-clamp-2 max-w-xl 2xl:max-w-2xl text-sm leading-6 text-[#f3e6dc] 2xl:text-base">{product.description || 'A flavourful addition to the meals you make and the moments you share.'}</p>
                       <p className="mt-3 text-xs font-medium text-[#ffb37b]">{formatPack(pack.qty, product.salesUnit, units)} · {formatCurrency(pack.price)} per pack</p>
                       <div className="mt-5 flex items-center gap-3">
                         {quantity > 0 ? (

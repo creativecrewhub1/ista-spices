@@ -33,7 +33,7 @@ export function SpicestHeader() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-orange-100/60 bg-white/95 backdrop-blur-md transition-all">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 w-full max-w-[min(94vw,2200px)] items-center justify-between px-4 sm:px-8 lg:px-12 2xl:px-16">
         
         {/* Brand Logo */}
         <Link to="/shop" className="flex items-center gap-2.5 group">
@@ -48,7 +48,7 @@ export function SpicestHeader() {
         </Link>
 
         {/* Center Navigation Links */}
-        <nav className="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-700">
+        <nav className="hidden md:flex items-center space-x-8 lg:space-x-12 2xl:space-x-16 text-sm 2xl:text-base font-medium text-gray-700">
           <DropdownMenu>
             <DropdownMenuTrigger className="flex items-center gap-1 hover:text-[#E85D19] transition-colors focus:outline-none cursor-pointer">
               Categories
