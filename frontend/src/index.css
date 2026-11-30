@@ -54,6 +54,15 @@
   .featured-range__card[data-active='true'] .featured-range__image { padding: 2rem 2rem 11rem; }
 }
 
+@media (min-width: 1536px) {
+  .featured-range__items { height: 40rem; }
+  .featured-range__card[data-active='true'] .featured-range__image { padding: 2.5rem 2.5rem 12rem; }
+}
+
+@media (min-width: 2000px) {
+  .featured-range__items { height: 46rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .featured-range__card { transition: none; }
 }
@@ -298,6 +307,9 @@ a[data-slot='button']:not([data-size='icon']):not([data-size='icon-sm']):not([da
 
 html {
   color-scheme: light;
+  width: 100%;
+  min-width: 320px;
+  overflow-x: hidden;
 }
 
 html.dark {
@@ -305,7 +317,32 @@ html.dark {
 }
 
 #root {
+  width: 100%;
+  min-width: 0;
   min-height: 100svh;
+}
+
+/* Keep storefront layouts tied to the available viewport width. The fluid
+   gutters preserve breathing room on large displays without forcing a
+   fixed-width canvas when browser zoom reduces the CSS viewport. */
+.storefront {
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+.storefront img {
+  max-width: 100%;
+}
+
+.storefront .mx-auto.max-w-7xl {
+  width: min(100% - clamp(2rem, 6vw, 5rem), 80rem);
+}
+
+@media (max-width: 639px) {
+  .storefront .mx-auto.max-w-7xl {
+    width: calc(100% - 2rem);
+  }
 }
 
 ::selection {

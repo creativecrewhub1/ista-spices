@@ -67,7 +67,7 @@ export function SpicestHero({ onBuyNowClick, onMoreProductClick }: SpicestHeroPr
   const slide = HERO_SLIDES[currentSlide]
 
   return (
-    <section className="relative w-full overflow-hidden bg-slate-950 min-h-[440px] sm:min-h-[520px] lg:min-h-[580px] flex items-center">
+    <section className="relative w-full overflow-hidden bg-slate-950 min-h-[440px] sm:min-h-[520px] lg:min-h-[580px] xl:min-h-[660px] 2xl:min-h-[740px] flex items-center">
       
       {/* Background Image Carousel Layer */}
       {HERO_SLIDES.map((s, index) => (
@@ -89,36 +89,36 @@ export function SpicestHero({ onBuyNowClick, onMoreProductClick }: SpicestHeroPr
       ))}
 
       {/* Hero Content Container */}
-      <div className="relative z-20 mx-auto max-w-7xl px-6 sm:px-12 lg:px-16 py-16 sm:py-24 w-full">
-        <div className="max-w-2xl space-y-6 motion-safe:animate-in motion-safe:fade-in-50 motion-safe:slide-in-from-left-4 duration-700">
+      <div className="relative z-20 mx-auto w-full max-w-[min(94vw,2200px)] px-4 sm:px-8 lg:px-12 2xl:px-16 py-16 sm:py-24 lg:py-32">
+        <div className="max-w-2xl lg:max-w-3xl 2xl:max-w-4xl space-y-6 lg:space-y-8 motion-safe:animate-in motion-safe:fade-in-50 motion-safe:slide-in-from-left-4 duration-700">
           
           {/* Slide 1: Desi Masale Typography (COOK WITH DELIGHT WITH OUR PRODUCTS) */}
           {slide.type === 'desi_masale' ? (
             <div className="space-y-1">
               <div className="flex items-baseline gap-3">
-                <span className="font-sans text-5xl sm:text-7xl lg:text-8xl font-black text-white tracking-tight uppercase leading-none drop-shadow-lg">
+                <span className="font-sans text-5xl sm:text-7xl lg:text-8xl 2xl:text-9xl font-black text-white tracking-tight uppercase leading-none drop-shadow-lg">
                   {slide.line1}
                 </span>
-                <span className="font-serif italic text-3xl sm:text-5xl font-normal text-rose-500 tracking-wider drop-shadow-md">
+                <span className="font-serif italic text-3xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-normal text-rose-500 tracking-wider drop-shadow-md">
                   {slide.line1Accent}
                 </span>
               </div>
-              <div className="font-serif italic text-5xl sm:text-7xl lg:text-8xl text-white font-light tracking-wide leading-none drop-shadow-xl text-shadow-lg">
+              <div className="font-serif italic text-5xl sm:text-7xl lg:text-8xl 2xl:text-9xl text-white font-light tracking-wide leading-none drop-shadow-xl text-shadow-lg">
                 {slide.line2}
               </div>
-              <div className="font-mono text-xs sm:text-sm lg:text-base font-extrabold uppercase tracking-[0.35em] text-slate-300 pt-2 drop-shadow-sm">
+              <div className="font-mono text-xs sm:text-sm lg:text-base 2xl:text-lg font-extrabold uppercase tracking-[0.35em] text-slate-300 pt-2 drop-shadow-sm">
                 {slide.line3}
               </div>
             </div>
           ) : (
             /* Slide 2 & 3: Classic Serif Title */
-            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-light text-white leading-tight tracking-wide drop-shadow-md">
+            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-light text-white leading-tight tracking-wide drop-shadow-md">
               {slide.title}
             </h1>
           )}
 
           {/* Subtitle Description */}
-          <p className="text-gray-200 text-sm sm:text-base lg:text-lg font-sans max-w-xl leading-relaxed drop-shadow-sm">
+          <p className="text-gray-200 text-sm sm:text-base lg:text-lg 2xl:text-xl font-sans max-w-xl 2xl:max-w-2xl leading-relaxed drop-shadow-sm">
             {slide.subtitle}
           </p>
 

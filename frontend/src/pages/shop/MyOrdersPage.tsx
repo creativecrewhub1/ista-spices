@@ -21,7 +21,7 @@ export function MyOrdersPage() {
   return (
     <div className={cn('storefront min-h-svh bg-background pb-8 font-sans text-foreground', pageEnter)}>
       <ShopHeader />
-      <div className="mx-auto max-w-3xl px-4 py-8 md:px-8">
+      <div className="mx-auto w-full max-w-4xl px-4 py-8 md:px-8">
         <h1 className="mb-6 font-display text-3xl font-bold text-foreground sm:text-4xl">My orders</h1>
 
         {isLoading ? (

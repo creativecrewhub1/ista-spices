@@ -11,7 +11,7 @@ export function ShopHeader() {
 
   return (
     <header className="sticky top-0 z-40 bg-background/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-background/85">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 md:px-8">
+      <div className="mx-auto flex h-16 w-full max-w-[min(94vw,1600px)] items-center justify-between gap-4 px-4 sm:px-8 lg:px-12">
         <Link to="/shop" className="flex items-center gap-2.5">
           <img
             src="/images/spicest/logo.webp"
